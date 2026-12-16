@@ -1,0 +1,27 @@
+ROOM MAPPER - START HERE
+
+Needs Windows 10 or 11, and 64-bit Python 3.10 or newer:
+https://www.python.org/downloads/
+
+SET UP
+1. Extract the whole zip. Don't run it from inside the zip.
+2. Double-click run.bat. The first time, it downloads a few hundred MB.
+3. In Roblox, press Ctrl+Shift+F3 (or Shift+F3), then Shift+1 until you see
+   "Player Replication Focus".
+4. In Room Mapper, click Pick Coordinates Area, drag a tight box around its
+   (x: ..., y: ..., z: ...) line, then press Enter.
+
+MAP A ROOM
+1. Walk straight into a wall and press F6 while you're against it.
+2. Go around the room in order, once at every wall, including short ones.
+3. Back at the first wall, press F6 near where you started.
+4. Stand in the middle of each doorway and press F7. Do every door.
+F8 undoes. For slanted walls, press F5 at both ends instead of F6.
+Map rooms one after another so they join up well.
+
+SEND YOUR ROOMS BACK
+Zip the "rooms" folder and send it. Don't rename the files.
+To add someone else's rooms, drop their zip on the Room Mapper window.
+
+It only reads a screenshot and Roblox's log file. It doesn't touch the game.
+More help is in README.md. Credits are in CREDITS.md.

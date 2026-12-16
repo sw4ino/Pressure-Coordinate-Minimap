@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Straight5",
+  "notes": "",
+  "walls": [
+    [[69.39, 11.9], [69.39, -16.08], [6.76, -16.08], [6.76, 11.9], [69.39, 11.9]]
+  ],
+  "obstacles": [],
+  "nodes": [],
+  "links": [],
+  "safe_spots": [],
+  "marks": [],
+  "doors": [
+    {"id": "A", "a": [6.76, -6.12], "b": [6.76, 1.88], "flip": false, "entered": 1, "exited": 0, "depth": 1.66, "opens": null},
+    {"id": "B", "a": [69.39, 2.53], "b": [69.39, -5.47], "flip": false, "entered": 0, "exited": 0, "depth": 0.57, "opens": null}
+  ],
+  "walks": []
+}

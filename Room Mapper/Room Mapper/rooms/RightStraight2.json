@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "RightStraight2",
+  "notes": "",
+  "walls": [
+    [[-0.14, -19.8], [28.29, -19.8], [28.29, 12.2], [62.97, 12.2], [62.97, 41.35], [0.34, 41.35], [0.34, 4.53], [-0.14, 4.53], [-0.14, -19.8]]
+  ],
+  "obstacles": [],
+  "nodes": [],
+  "links": [],
+  "safe_spots": [],
+  "marks": [],
+  "doors": [
+    {"id": "A", "a": [-0.0, -11.0], "b": [-0.0, -3.0], "flip": false, "entered": 3, "exited": 0, "depth": 0.0, "opens": null},
+    {"id": "B", "a": [63.0, 31.0], "b": [63.0, 24.0], "flip": false, "entered": 0, "exited": 2, "depth": 0.0, "opens": null}
+  ],
+  "walks": []
+}
